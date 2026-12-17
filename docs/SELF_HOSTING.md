@@ -242,6 +242,10 @@ Go formatting/tests/build/lint and reachable-vulnerability checks, isolated API
 database smoke, and optional monitoring contracts against that SHA. Only successful
 candidates produce a draft GitHub Release. Tags must never be moved after creation.
 
+Only the first run triggered by a tag push generates release notes. Retries and
+manual runs preserve the draft text. If the first run failed before creating a
+draft, write the notes in the new draft before publishing.
+
 Review the draft release notes and include the scope, compatibility/migration
 changes, exact checks, and the limits of the recorded acceptance evidence. Re-run
 the release workflow manually with its existing tag and `publish=true` to publish.

@@ -248,6 +248,7 @@ jobs:
         with:
           tag_name: ${{ needs.candidate.outputs.tag }}
           target_commitish: ${{ needs.candidate.outputs.sha }}
-          generate_release_notes: true
+          # Regenerating notes replaces the maintainer's reviewed draft.
+          generate_release_notes: ${{ github.event_name == 'push' && github.run_attempt == '1' }}
           draft: ${{ github.event_name != 'workflow_dispatch' || !inputs.publish }}
           prerelease: ${{ needs.candidate.outputs.prerelease == 'true' }}
