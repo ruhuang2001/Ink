@@ -8,4 +8,5 @@ overrides:
   undici: 7.30.1
   yaml: 2.8.3
   js-beautify>glob: 14.0.6
+  glob@14>minimatch: 11.0.13
   editorconfig>minimatch: 11.0.13
