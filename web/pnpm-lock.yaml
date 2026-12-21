@@ -21,17 +21,17 @@ importers:
   .:
     dependencies:
       pinia:
-        specifier: ^4.1.0
-        version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
+        specifier: ^4.1.1
+        version: 4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
       vue-i18n:
-        specifier: ^11.5.0
-        version: 11.5.0(vue@3.5.47(typescript@6.0.3))
+        specifier: ^11.5.2
+        version: 11.5.2(vue@3.5.47(typescript@6.0.3))
       vue-router:
         specifier: ^5.7.1
-        version: 5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.8.3))(vue@3.5.47(typescript@6.0.3))
+        version: 5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.8.3))(vue@3.5.47(typescript@6.0.3))
     devDependencies:
       '@tailwindcss/postcss':
         specifier: 4.3.5
@@ -141,20 +141,20 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@intlify/core-base@11.5.0':
-    resolution: {integrity: sha512-c1Z4BVkS1Hd8rmm0TQxpzJ5gn/h4ast1OUD4Va2VRFxsZuqbmoTWu4wpDPO9lTlu0FB2HZj8S3jLiBFXJdbSfw==}
+  '@intlify/core-base@11.5.2':
+    resolution: {integrity: sha512-pUqQ1/7mge9QUinpKfBnucyQxblHyYiX8+5r5wZvqzmOycphD6cZyWS4olAwpq6ZFnHGojTII+ZqVs35hKD1YQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/devtools-types@11.5.0':
-    resolution: {integrity: sha512-cgT3Q3wTxdy0beSVHYRhjxuTmDpeIK4/Ze97gjrO/jnuCf4Nug6s+O3uSaRmK3H9wyiT0H/4dB7lvLT4+hH8iQ==}
+  '@intlify/devtools-types@11.5.2':
+    resolution: {integrity: sha512-PCtkkX9KTSXAf+Ef0G4RlnSvzMiqTKrBR8n6q768Jxh9NDOZ+IWmryqTYrV1m0urpZASvhXtvqhKaicJ7r+wFQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/message-compiler@11.5.0':
-    resolution: {integrity: sha512-4twRorzQKNewUHJr22yi7vLtCjkZbvor1b0IWUMySXSKoBC6Ias6bpOOQi+O47xJb/r6ttkTwRLOGNXsFXUhZQ==}
+  '@intlify/message-compiler@11.5.2':
+    resolution: {integrity: sha512-WJqA3lrcPsBr4Jp4R/wX4WyrSkEvdlJPkRo79VR9Wvpq0y4bh2bcRRDoidHP2mPdZOc9d0fa4A6MMtxif9nIVA==}
     engines: {node: '>= 22'}
 
-  '@intlify/shared@11.5.0':
-    resolution: {integrity: sha512-06XVVVifoDrIN6lm8UEkQTOp6sxnK017MDi93co/YYaYKsbslFtecNtc22nYNbtV+t6nAgcOtQ831SB1RL7vrQ==}
+  '@intlify/shared@11.5.2':
+    resolution: {integrity: sha512-0j6RSCiZKHRX2x3ZOgisAsqPHt1SRpo83qSQcNpWB/F4Sl5qAj9GHzwmgV1/xFEgtmPziNxutHpsndK1ktL/gw==}
     engines: {node: '>= 22'}
 
   '@isaacs/nonrecursive-glob-match@1.1.0':
@@ -1127,9 +1127,6 @@ packages:
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
-  nostics@1.3.0:
-    resolution: {integrity: sha512-wzRsrJwNlFbqIRQt8aCeL2WE8USip/uuvGSOZV1D02CxX8ABTMbw8IywKjH7yWHETMXbWJI4OBpihg9rmz2Vyg==}
-
   nostics@1.4.0:
     resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
 
@@ -1192,8 +1189,8 @@ packages:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
     engines: {node: '>=12'}
 
-  pinia@4.1.0:
-    resolution: {integrity: sha512-+5/HMuVjYQfKlCD5xQ7zfXn1xUzYFEa7pd0DQK5SaMfZCaFRTHlaH/c02N1FoGOdlzSiwf5EOPgJx//1QDw6gw==}
+  pinia@4.1.1:
+    resolution: {integrity: sha512-ChgJwWN8iY/HDE2RISf+DXwmmjGhi9D6r6H5hcoesQmqoQQO34ufiwUN0kNT6NGM0DlQMlPdVWo+wnbTQG+Z/A==}
     peerDependencies:
       '@vue/devtools-api': ^8.2.1
       typescript: '>=5.6.0'
@@ -1466,8 +1463,8 @@ packages:
   vue-component-type-helpers@3.4.1:
     resolution: {integrity: sha512-kQnhP/qB9F6tWk3vzGXXXYFBbLSDn8KGM+V1TkxzCPJCdcXyArxKUpcJwFoUDUzJ6fnBoXlcxX+RYPeNupQeBg==}
 
-  vue-i18n@11.5.0:
-    resolution: {integrity: sha512-54oie/dLwea8jX4Ojl9FyMsaW5/E9Mp4OcdXZhLemlLOdD1Min7N71HpR8reH3vklSsC5eZ3EZdLUdmK1GtVXQ==}
+  vue-i18n@11.5.2:
+    resolution: {integrity: sha512-dkhKRzb8KyhJSJbpT8RIuuRqfDQZR5cX7RYr3cfrEjwIj08KhybkYFdfJTo888XZOBT4vohYQq6y9wdD4KsZjw==}
     engines: {node: '>= 22'}
     peerDependencies:
       vue: ^3.0.0
@@ -1574,23 +1571,23 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@intlify/core-base@11.5.0':
+  '@intlify/core-base@11.5.2':
     dependencies:
-      '@intlify/devtools-types': 11.5.0
-      '@intlify/message-compiler': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/devtools-types': 11.5.2
+      '@intlify/message-compiler': 11.5.2
+      '@intlify/shared': 11.5.2
 
-  '@intlify/devtools-types@11.5.0':
+  '@intlify/devtools-types@11.5.2':
     dependencies:
-      '@intlify/core-base': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/core-base': 11.5.2
+      '@intlify/shared': 11.5.2
 
-  '@intlify/message-compiler@11.5.0':
+  '@intlify/message-compiler@11.5.2':
     dependencies:
-      '@intlify/shared': 11.5.0
+      '@intlify/shared': 11.5.2
       source-map-js: 1.2.2
 
-  '@intlify/shared@11.5.0': {}
+  '@intlify/shared@11.5.2': {}
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
@@ -2355,8 +2352,6 @@ snapshots:
     dependencies:
       abbrev: 5.0.0
 
-  nostics@1.3.0: {}
-
   nostics@1.4.0: {}
 
   obug@3.0.0: {}
@@ -2430,10 +2425,10 @@ snapshots:
 
   picomatch@4.0.4: {}
 
-  pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)):
+  pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue/devtools-api': 8.2.1
-      nostics: 1.3.0
+      nostics: 1.4.0
       vue: 3.5.47(typescript@6.0.3)
     optionalDependencies:
       typescript: 6.0.3
@@ -2616,15 +2611,15 @@ snapshots:
 
   vue-component-type-helpers@3.4.1: {}
 
-  vue-i18n@11.5.0(vue@3.5.47(typescript@6.0.3)):
+  vue-i18n@11.5.2(vue@3.5.47(typescript@6.0.3)):
     dependencies:
-      '@intlify/core-base': 11.5.0
-      '@intlify/devtools-types': 11.5.0
-      '@intlify/shared': 11.5.0
+      '@intlify/core-base': 11.5.2
+      '@intlify/devtools-types': 11.5.2
+      '@intlify/shared': 11.5.2
       '@vue/devtools-api': 6.6.4
       vue: 3.5.47(typescript@6.0.3)
 
-  vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.8.3))(vue@3.5.47(typescript@6.0.3)):
+  vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.8.3))(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
@@ -2645,7 +2640,7 @@ snapshots:
       vue: 3.5.47(typescript@6.0.3)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
-      pinia: 4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
+      pinia: 4.1.1(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.8.3)
     transitivePeerDependencies:
       - '@farmfe/core'
