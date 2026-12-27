@@ -244,7 +244,7 @@ jobs:
           CANDIDATE_SHA: ${{ needs.candidate.outputs.sha }}
         run: test "$(git rev-parse --verify "refs/tags/$CANDIDATE_TAG^{commit}")" = "$CANDIDATE_SHA"
       - name: create or publish the checked release
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           tag_name: ${{ needs.candidate.outputs.tag }}
           target_commitish: ${{ needs.candidate.outputs.sha }}
